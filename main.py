@@ -8,7 +8,7 @@ to output/entry.txt and prints it with its character count.
 import os
 
 ENTRY = (
-    "Bitcoin daily close: $43,150. "
+    "Bitcoin daily close: $45,000. "
     "BTC defended the $42,500 support twice this week, "
     "and the bounce off that level carries the close higher into the next session."
 )
